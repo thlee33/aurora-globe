@@ -1,7 +1,8 @@
 🌌 Aurora Globe Visualization with Spark.js
 Gaussian Splatting 기술 테스트용 한반도 상공 오로라 3D 시각화 
 
-이 프로젝트는 THREE.js와 Spark.js를 사용하여 지구본 위의 특정 좌표(한반도) 상공에 역동적으로 춤추는 오로라 현상을 리얼타임으로 렌더링합니다.
+이 프로젝트는 THREE.js와 Spark.js를 사용하여 지구본 위의 특정 좌표(한반도) 상공에 역동적으로 춤추는 오로라 현상을 리얼타임으로 렌더링합니다.  
+
 !['샘플 이미지'](https://github.com/thlee33/aurora-globe/blob/main/example.png)
 
 
