@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한반도 오로라 시뮬레이션</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background-color: #000;
+      color: white;
+      font-family: Pretendard, sans-serif;
+    }
+
+    #info {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 10;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 15px 20px;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    #info h1 {
+      margin: 0 0 10px 0;
+      font-size: 1.2rem;
+      background: linear-gradient(90deg, #4ade80, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    #info p {
+      margin: 0 0 10px 0;
+      font-size: 0.9rem;
+      color: #ddd;
+    }
+
+    .badges {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div id="info">
+    <h1>한반도 상공 오로라 뷰</h1>
+    <p>마우스 드래그로 시점을 회전하고 휠로 줌인/아웃 할 수 있습니다.</p>
+    <div class="badges">
+      <span class="badge">THREE.js</span>
+      <span class="badge">Spark.js Procedural Splats</span>
+    </div>
+  </div>
+  <!-- Import Maps: Three.js 및 Spark.js 로드 -->
+  <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/",
+          "@sparkjsdev/spark": "https://sparkjs.dev/releases/spark/0.1.10/spark.module.js"
+        }
+      }
+    </script>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
